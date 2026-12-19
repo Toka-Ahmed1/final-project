@@ -7,3 +7,4 @@ Cataflam,45.0,0
 coldandfree,80.0,1
 mox,10.0,2
 xyz,200.0,2
+er,100.0,5
